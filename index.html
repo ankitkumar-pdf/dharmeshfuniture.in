@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FurniCraft — Modern Furniture</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1>FurniCraft</h1>
+      <nav>
+        <a href="#products">Products</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="hero" class="hero">
+      <h2>Quality furniture for modern living</h2>
+      <p>Handpicked designs, delivered to your door.</p>
+      <a class="btn" href="#products">Shop Now</a>
+    </section>
+
+    <section id="products" class="products">
+      <h2>Our Products</h2>
+      <div id="productGrid" class="grid"></div>
+    </section>
+
+    <section id="about" class="card">
+      <h2>About FurniCraft</h2>
+      <p>FurniCraft builds durable, stylish furniture with sustainable materials. Small-batch production and careful finishing.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact Us</h2>
+      <form id="contactForm">
+        <label>Name<input name="name" required></label>
+        <label>Email<input name="email" type="email" required></label>
+        <label>Message<textarea name="message" rows="4" required></textarea></label>
+        <button type="submit" class="btn">Send</button>
+        <div id="status" class="status"></div>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> FurniCraft</small>
+    </div>
+  </footer>
+
+  <template id="prodTpl">
+    <article class="product card">
+      <img class="thumb" alt="Product image"/>
+      <div class="prod-info">
+        <h3 class="title"></h3>
+        <p class="desc"></p>
+        <div class="prod-bottom">
+          <strong class="price"></strong>
+          <button class="btn addcart">View</button>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="script.js"></script>
+</body>
+</html>

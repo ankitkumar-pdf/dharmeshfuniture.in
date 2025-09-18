@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Nordic Oak Dining Table",
+    "short": "Solid oak, seats 6.",
+    "long": "Handcrafted oak dining table finished with water-based lacquer. Dimensions: 200x90x76 cm.",
+    "price": "₹24,999",
+    "image": "assets/placeholder.svg"
+  },
+  {
+    "id": 2,
+    "name": "Minimal Sofa 3-seater",
+    "short": "Comfortable modern sofa.",
+    "long": "L-shaped fabric sofa with removable covers. Solid pine frame.",
+    "price": "₹39,499",
+    "image": "assets/placeholder.svg"
+  },
+  {
+    "id": 3,
+    "name": "Scandi Bed Frame",
+    "short": "Platform bed with slats.",
+    "long": "Solid wood bed frame with slatted base. King size available.",
+    "price": "₹18,750",
+    "image": "assets/placeholder.svg"
+  }
+]
